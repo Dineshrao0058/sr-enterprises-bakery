@@ -12,8 +12,9 @@ A static bakery storefront hosted on GitHub Pages.
 ## Hosting
 
 The customer-facing site deploys automatically to GitHub Pages when changes are pushed to the `pages` branch.
-The demo admin panel is intentionally excluded from the public deployment. Products and inquiries
-are stored in the visitor's browser and are not shared between devices.
+The public demo admin panel is available at `/admin.html`. It has no password and is not private.
+Products and inquiries are stored in each visitor's browser and are not shared between devices.
+Do not use it for real customer or business data; real administration requires server-side authentication and a database.
 
 ## Local preview
 
