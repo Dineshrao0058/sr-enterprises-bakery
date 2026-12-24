@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Inquiry | SR Enterprises Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🥖</div>
+        <div class="logo-text">
+          <h1>SR Enterprises</h1>
+          <span>Freshly Baked Happiness</span>
+        </div>
+      </a>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="nav-cta active">Order Inquiry</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top: 50px;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">GET IN TOUCH</span>
+        <h2>Order Inquiry</h2>
+        <p>Tell us what you need. We’ll call or message you to confirm details, price & delivery.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Contact Details</h3>
+          <div class="contact-item">
+            <div class="icon">📍</div>
+            <div>
+              <h4>Location</h4>
+              <p>Madhavarm nagar, jagithgiri gutta, Hyderabad</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">📞</div>
+            <div>
+              <h4>Phone / WhatsApp</h4>
+              <p>+91 7731022996</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <p>hello@srenterprises.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon">🕐</div>
+            <div>
+              <h4>Working Hours</h4>
+              <p>Mon – Sat: 7:00 AM – 5:00 PM<br>Sunday: 8:00 AM – 2:00 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3>Send Your Inquiry</h3>
+          <p>Fill the form below. We usually respond within a few hours.</p>
+
+          <div class="form-success" id="form-success"></div>
+
+          <form id="order-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" name="name" required placeholder="Full name">
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp *</label>
+                <input type="tel" id="phone" name="phone" required placeholder="+91 XXXXX XXXXX">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email (optional)</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="product">Product *</label>
+                <select id="product" name="product" required>
+                  <option value="">Select a product</option>
+                  <option value="Classic Butter Croissant">Classic Butter Croissant</option>
+                  <option value="Chocolate Truffle Cake">Chocolate Truffle Cake</option>
+                  <option value="Artisan Sourdough Bread">Artisan Sourdough Bread</option>
+                  <option value="Assorted Cookie Box">Assorted Cookie Box</option>
+                  <option value="Red Velvet Cupcakes">Red Velvet Cupcakes</option>
+                  <option value="Garlic Herb Focaccia">Garlic Herb Focaccia</option>
+                  <option value="Mango Passion Tart">Mango Passion Tart</option>
+                  <option value="Almond Biscotti">Almond Biscotti</option>
+                  <option value="Custom Order / Other">Custom Order / Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="quantity">Quantity *</label>
+                <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="requestedDate">Preferred date (optional)</label>
+              <input type="date" id="requestedDate" name="requestedDate">
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message / Special Requests</label>
+              <textarea id="message" name="message" rows="4" placeholder="Any special instructions, preferred delivery date, custom requirements..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+              Submit Inquiry →
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon">🥖</div>
+            <div class="logo-text"><h1>SR Enterprises</h1></div>
+          </div>
+          <p>Fresh breads, cakes, pastries & cookies. Starting small, growing with love.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <ul>
+            <li><a href="products.html">Cakes</a></li>
+            <li><a href="products.html">Breads</a></li>
+            <li><a href="products.html">Pastries</a></li>
+            <li><a href="products.html">Cookies</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>📍 Bāspalli, Telangana</li>
+            <li>📞 +91 XXXXX XXXXX</li>
+            <li>✉️ hello@srenterprises.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2025 SR Enterprises. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

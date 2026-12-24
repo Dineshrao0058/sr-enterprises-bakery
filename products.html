@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Products | SR Enterprises Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="products">
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🥖</div>
+        <div class="logo-text">
+          <h1>SR Enterprises</h1>
+          <span>Freshly Baked Happiness</span>
+        </div>
+      </a>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="nav-cta">Order Inquiry</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top: 50px;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">FULL MENU</span>
+        <h2>Our Baked Goods</h2>
+        <p>Search the menu, add items to your bag, and send one complete request on WhatsApp.</p>
+      </div>
+      <div class="catalog-toolbar">
+        <div class="search-wrap">
+          <input id="product-search" type="search" placeholder="Search breads, cakes, cookies..." aria-label="Search products">
+        </div>
+        <div class="filters" aria-label="Product categories">
+          <button class="filter-btn active" type="button" data-category="all">All</button>
+          <button class="filter-btn" type="button" data-category="cake">Cakes</button>
+          <button class="filter-btn" type="button" data-category="bread">Breads</button>
+          <button class="filter-btn" type="button" data-category="pastry">Pastries</button>
+          <button class="filter-btn" type="button" data-category="cookie">Cookies</button>
+        </div>
+      </div>
+      <div class="products-grid" id="products-grid">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon">🥖</div>
+            <div class="logo-text"><h1>SR Enterprises</h1></div>
+          </div>
+          <p>Fresh breads, cakes, pastries & cookies. Starting small, growing with love.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <ul>
+            <li><a href="products.html">Cakes</a></li>
+            <li><a href="products.html">Breads</a></li>
+            <li><a href="products.html">Pastries</a></li>
+            <li><a href="products.html">Cookies</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>📍 Bāspalli, Telangana</li>
+            <li>📞 +91 XXXXX XXXXX</li>
+            <li>✉️ hello@srenterprises.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2025 SR Enterprises. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
